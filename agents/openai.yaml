@@ -1,4 +1,4 @@
 interface:
   display_name: "CN-Patent-Skill"
-  short_description: "从研发材料一次完成中国发明专利技术终稿、整包复核和可编辑文件交付"
-  default_prompt: "用 $cn-patent-skill 根据现有材料生成中国发明专利终稿，完成核查和修正后交付整套可编辑文件。"
+  short_description: "评估并检索中国发明专利方向，选定后正式撰写并以代理师视角复核终稿"
+  default_prompt: "用 $cn-patent-skill 评估我的发明点，检索后给我方向建议；我选定后请撰写、审查并交付终稿。"

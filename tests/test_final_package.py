@@ -40,6 +40,17 @@ class FinalPackageTest(unittest.TestCase):
                     package(self.output, documents)
                 self.assertFalse(self.output.exists())
 
+    def test_plain_text_does_not_satisfy_native_equation_request(self):
+        document = self.document("说明书.docx")
+        with self.assertRaisesRegex(ValueError, "native Word equation"):
+            package(self.output, [document], [document.name])
+        self.assertFalse(self.output.exists())
+        document = self.document("说明书.docx", '<w:p><m:oMath xmlns:m='
+                                 '"http://schemas.openxmlformats.org/officeDocument/2006/math">'
+                                 '<m:r><m:t>L</m:t></m:r></m:oMath></w:p>')
+        package(self.output, [document], [document.name])
+        self.assertTrue(self.output.exists())
+
     def test_rejects_corrupt_internal_xml(self):
         document = self.document("摘要.docx")
         with ZipFile(document, "a") as doc:

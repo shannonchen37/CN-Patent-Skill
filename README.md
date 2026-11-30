@@ -2,7 +2,7 @@
 
 主对话协调选题、撰写和审查三个 Agent。选题未经你确认时，流程停在第一阶段。方向确定后，撰写 Agent 可就具体权项请选题 Agent 补查，审查 Agent 可将问题退回撰写 Agent 并复验最终 Word。只支持单对话的客户端按相同顺序执行，并说明实际审查方式。
 
-![三个 Agent 之间的交接、退修和终稿交付](assets/workflow-zh.png)
+![三个 Agent 之间的交接、退修和终稿交付](assets/cn-patent-skill-workflow.svg)
 
 | 阶段 | 你会得到什么 |
 |---|---|

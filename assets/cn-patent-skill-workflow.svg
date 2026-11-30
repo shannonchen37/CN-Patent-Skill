@@ -1,0 +1,134 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC','Source Han Sans SC',sans-serif" xmlns:c2pa="http://c2pa.org/manifest">
+<defs>
+<marker id="mi" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1F2A3C"/></marker>
+<marker id="mb" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#5B8DEF"/></marker>
+<marker id="mr" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#E5646E"/></marker>
+<marker id="mp" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#8B6FD6"/></marker>
+</defs>
+<rect width="1200" height="800" rx="18" fill="#FAFAF8"/>
+<text x="60" y="66" font-size="28" fill="#1F2A3C" font-weight="700">CN-Patent-Skill 工作机制</text>
+<text x="60" y="94" font-size="14" fill="#6B7685">主对话协调三个独立 Agent；案件台账记录稿次与轮次；申请前代理师返稿可往返接续</text>
+<rect x="230" y="130" width="915" height="30" rx="15" fill="#1F2A3C"/>
+<text x="687" y="150" font-size="13" fill="#fff" font-weight="600" text-anchor="middle">主对话 · 协调交接 · 维护案件台账（稿次、收发文件、轮次、未决项）· 审查通过后才交付</text>
+<rect x="60" y="130" width="130" height="300" rx="16" fill="#EEF0F3"/>
+<text x="125" y="170" font-size="15" fill="#1F2A3C" font-weight="700" text-anchor="middle">用户 / 发明人</text>
+<text x="125" y="226" font-size="13" fill="#3A4656" text-anchor="middle">提供研发材料</text>
+<text x="125" y="246" font-size="12" fill="#6B7685" text-anchor="middle">项目 · 论文 · 交底</text>
+<text x="125" y="300" font-size="13" fill="#3F6FD8" font-weight="700" text-anchor="middle">决定保护方向</text>
+<text x="125" y="320" font-size="12" fill="#6B7685" text-anchor="middle">选题交付后确认</text>
+<text x="125" y="376" font-size="12" fill="#6B7685" text-anchor="middle">仅在无法绕开的</text>
+<text x="125" y="394" font-size="12" fill="#6B7685" text-anchor="middle">事实冲突时答复</text>
+<rect x="230" y="180" width="265" height="250" rx="16" fill="#EAF1FE"/>
+<circle cx="268" cy="220" r="15" fill="#5B8DEF"/>
+<text x="268" y="226" font-size="16" fill="#fff" font-weight="700" text-anchor="middle">1</text>
+<text x="294" y="218" font-size="17" fill="#1F2A3C" font-weight="700">选题与检索</text>
+<text x="294" y="237" font-size="12" fill="#6B7685">选题 Agent</text>
+<circle cx="258" cy="274" r="3" fill="#5B8DEF"/>
+<text x="272" y="278" font-size="13" fill="#3A4656">还原原做法与改动</text>
+<circle cx="258" cy="302" r="3" fill="#5B8DEF"/>
+<text x="272" y="306" font-size="13" fill="#3A4656">检索专利、论文并核对原文</text>
+<circle cx="258" cy="330" r="3" fill="#5B8DEF"/>
+<text x="272" y="334" font-size="13" fill="#3A4656">区分已公开特征与差异</text>
+<circle cx="258" cy="358" r="3" fill="#5B8DEF"/>
+<text x="272" y="362" font-size="13" fill="#3A4656">主选 + 2–3 个备选</text>
+<rect x="254" y="382" width="217" height="30" rx="15" fill="#5B8DEF"/>
+<text x="362.5" y="402" font-size="13" fill="#fff" font-weight="600" text-anchor="middle">等待用户确认方向</text>
+<rect x="555" y="180" width="265" height="250" rx="16" fill="#E2F4F1"/>
+<circle cx="593" cy="220" r="15" fill="#2FA597"/>
+<text x="593" y="226" font-size="16" fill="#fff" font-weight="700" text-anchor="middle">2</text>
+<text x="619" y="218" font-size="17" fill="#1F2A3C" font-weight="700">正式撰写</text>
+<text x="619" y="237" font-size="12" fill="#6B7685">撰写 Agent</text>
+<circle cx="583" cy="274" r="3" fill="#2FA597"/>
+<text x="597" y="278" font-size="13" fill="#3A4656">先定保护范围与独权</text>
+<circle cx="583" cy="302" r="3" fill="#2FA597"/>
+<text x="597" y="306" font-size="13" fill="#3A4656">搭好实施例与主图</text>
+<circle cx="583" cy="330" r="3" fill="#2FA597"/>
+<text x="597" y="334" font-size="13" fill="#3A4656">展开从属项、说明书、摘要</text>
+<circle cx="583" cy="358" r="3" fill="#2FA597"/>
+<text x="597" y="362" font-size="13" fill="#3A4656">前置排查重复返修点</text>
+<rect x="579" y="382" width="217" height="30" rx="15" fill="#2FA597"/>
+<text x="687.5" y="402" font-size="13" fill="#fff" font-weight="600" text-anchor="middle">待审 Word + 材料依据</text>
+<rect x="880" y="180" width="265" height="250" rx="16" fill="#FDF0E2"/>
+<circle cx="918" cy="220" r="15" fill="#F2994A"/>
+<text x="918" y="226" font-size="16" fill="#fff" font-weight="700" text-anchor="middle">3</text>
+<text x="944" y="218" font-size="17" fill="#1F2A3C" font-weight="700">代理师视角审查</text>
+<text x="944" y="237" font-size="12" fill="#6B7685">审查 Agent</text>
+<circle cx="908" cy="274" r="3" fill="#F2994A"/>
+<text x="922" y="278" font-size="13" fill="#3A4656">把待审稿当首次收到的案件</text>
+<circle cx="908" cy="302" r="3" fill="#F2994A"/>
+<text x="922" y="306" font-size="13" fill="#3A4656">用最近文献挑战独权</text>
+<circle cx="908" cy="330" r="3" fill="#F2994A"/>
+<text x="922" y="334" font-size="13" fill="#3A4656">反例复核：范围/实施/效果</text>
+<circle cx="908" cy="358" r="3" fill="#F2994A"/>
+<text x="922" y="362" font-size="13" fill="#3A4656">逐页验收图、公式、摘要图</text>
+<rect x="904" y="382" width="217" height="30" rx="15" fill="#F2994A"/>
+<text x="1012.5" y="402" font-size="13" fill="#fff" font-weight="600" text-anchor="middle">复验通过 → 交付</text>
+<path d="M194 305H226" stroke="#1F2A3C" stroke-width="2.5" stroke-linecap="round" fill="none" marker-end="url(#mi)"/>
+<path d="M499 305H551" stroke="#1F2A3C" stroke-width="2.5" stroke-linecap="round" fill="none" marker-end="url(#mi)"/>
+<path d="M824 305H876" stroke="#1F2A3C" stroke-width="2.5" stroke-linecap="round" fill="none" marker-end="url(#mi)"/>
+<text x="525" y="291" font-size="11" fill="#6B7685" text-anchor="middle">确认</text>
+<text x="850" y="291" font-size="11" fill="#6B7685" text-anchor="middle">送审</text>
+<path d="M640 430V454Q640 470 624 470H376Q360 470 360 454V436" stroke="#5B8DEF" stroke-width="2.5" stroke-linecap="round" fill="none" marker-end="url(#mb)"/>
+<rect x="405" y="458" width="190" height="24" rx="12" fill="#FAFAF8"/>
+<text x="500" y="475" font-size="12" fill="#3F6FD8" font-weight="600" text-anchor="middle">区别特征疑似重合 → 定向复查</text>
+<path d="M960 430V454Q960 470 944 470H746Q730 470 730 454V436" stroke="#E5646E" stroke-width="2.5" stroke-linecap="round" fill="none" marker-end="url(#mr)"/>
+<rect x="760" y="458" width="170" height="24" rx="12" fill="#FAFAF8"/>
+<text x="845" y="475" font-size="12" fill="#D04A55" font-weight="600" text-anchor="middle">有问题 → 退回修改并复验</text>
+<text x="845" y="500" font-size="11" fill="#6B7685" text-anchor="middle">每稿最多 5 轮 · 超限交回待确认稿</text>
+<path d="M1090 434V536" stroke="#1F2A3C" stroke-width="2.5" stroke-linecap="round" fill="none" marker-end="url(#mi)"/>
+<rect x="60" y="540" width="786" height="182" rx="16" fill="#F0ECFA"/>
+<text x="84" y="570" font-size="15" fill="#1F2A3C" font-weight="700">申请前代理师返稿往返</text>
+<rect x="250" y="554" width="64" height="22" rx="11" fill="#8B6FD6"/>
+<text x="282" y="570" font-size="11" fill="#fff" font-weight="600" text-anchor="middle">返稿时启用</text>
+<rect x="84" y="590" width="134" height="78" rx="12" fill="#fff"/>
+<circle cx="106" cy="613" r="11" fill="#8B6FD6"/>
+<text x="106" y="618" font-size="12" fill="#fff" font-weight="700" text-anchor="middle">1</text>
+<text x="124" y="618" font-size="14" fill="#1F2A3C" font-weight="700">配对</text>
+<text x="96" y="640" font-size="11.5" fill="#3A4656">台账找发出稿</text>
+<text x="96" y="657" font-size="11.5" fill="#3A4656">与本轮返稿配对</text>
+<path d="M221 629H233" stroke="#8B6FD6" stroke-width="2.2" stroke-linecap="round" fill="none" marker-end="url(#mp)"/>
+<rect x="236" y="590" width="134" height="78" rx="12" fill="#FDECEE"/>
+<circle cx="258" cy="613" r="11" fill="#E5646E"/>
+<text x="258" y="618" font-size="12" fill="#fff" font-weight="700" text-anchor="middle">2</text>
+<text x="276" y="618" font-size="14" fill="#1F2A3C" font-weight="700">分流</text>
+<text x="248" y="640" font-size="11.5" fill="#3A4656">审查意见通知书</text>
+<text x="248" y="657" font-size="11.5" fill="#3A4656">转承办代理师</text>
+<path d="M373 629H385" stroke="#8B6FD6" stroke-width="2.2" stroke-linecap="round" fill="none" marker-end="url(#mp)"/>
+<rect x="388" y="590" width="134" height="78" rx="12" fill="#fff"/>
+<circle cx="410" cy="613" r="11" fill="#8B6FD6"/>
+<text x="410" y="618" font-size="12" fill="#fff" font-weight="700" text-anchor="middle">3</text>
+<text x="428" y="618" font-size="14" fill="#1F2A3C" font-weight="700">回改</text>
+<text x="400" y="640" font-size="11.5" fill="#3A4656">撰写 Agent 沿用</text>
+<text x="400" y="657" font-size="11.5" fill="#3A4656">律师已改处并答复</text>
+<path d="M525 629H537" stroke="#8B6FD6" stroke-width="2.2" stroke-linecap="round" fill="none" marker-end="url(#mp)"/>
+<rect x="540" y="590" width="134" height="78" rx="12" fill="#fff"/>
+<circle cx="562" cy="613" r="11" fill="#8B6FD6"/>
+<text x="562" y="618" font-size="12" fill="#fff" font-weight="700" text-anchor="middle">4</text>
+<text x="580" y="618" font-size="14" fill="#1F2A3C" font-weight="700">复验</text>
+<text x="552" y="640" font-size="11.5" fill="#3A4656">审查 Agent 逐条</text>
+<text x="552" y="657" font-size="11.5" fill="#3A4656">核对实际 Word</text>
+<path d="M677 629H689" stroke="#8B6FD6" stroke-width="2.2" stroke-linecap="round" fill="none" marker-end="url(#mp)"/>
+<rect x="692" y="590" width="134" height="78" rx="12" fill="#fff"/>
+<circle cx="714" cy="613" r="11" fill="#8B6FD6"/>
+<text x="714" y="618" font-size="12" fill="#fff" font-weight="700" text-anchor="middle">5</text>
+<text x="732" y="618" font-size="14" fill="#1F2A3C" font-weight="700">交付</text>
+<text x="704" y="640" font-size="11.5" fill="#3A4656">回改文件 + 逐条答复</text>
+<text x="704" y="657" font-size="11.5" fill="#3A4656">发送须用户授权</text>
+<path d="M759.0 670V688Q759.0 698 749.0 698H161.0Q151.0 698 151.0 688V674" stroke="#8B6FD6" stroke-width="2.2" stroke-linecap="round" fill="none" marker-end="url(#mp)"/>
+<rect x="270" y="686" width="360" height="24" rx="12" fill="#F0ECFA"/>
+<text x="450" y="703" font-size="12" fill="#6B4FC0" font-weight="600" text-anchor="middle">律师再返稿 → 新稿次，轮次从 0 起，承接未决项</text>
+<rect x="890" y="540" width="255" height="182" rx="16" fill="#1F2A3C"/>
+<text x="912" y="576" font-size="15" fill="#fff" font-weight="700">交付物 · 可编辑 Word</text>
+<rect x="912" y="594" width="211" height="22" rx="11" fill="#2E3C54"/>
+<text x="928" y="610" font-size="12.5" fill="#fff">《说明书》</text>
+<rect x="912" y="622" width="211" height="22" rx="11" fill="#2E3C54"/>
+<text x="928" y="638" font-size="12.5" fill="#fff">《说明书附图》</text>
+<rect x="912" y="650" width="211" height="22" rx="11" fill="#2E3C54"/>
+<text x="928" y="666" font-size="12.5" fill="#fff">《权利要求书》</text>
+<text x="912" y="696" font-size="11" fill="#9AA7BA">摘要及选定图号附于《说明书》末页</text>
+<text x="912" y="712" font-size="11" fill="#9AA7BA">修订版按约定回传</text>
+<path d="M888 630H850" stroke="#1F2A3C" stroke-width="2.5" stroke-linecap="round" fill="none" marker-end="url(#mi)"/>
+<text x="869" y="620" font-size="10.5" fill="#6B7685" text-anchor="middle">送代理师</text>
+<text x="600" y="752" font-size="12.5" fill="#3A4656" text-anchor="middle">入口：新项目 → ①　　已确认主线要求撰写 → ②　　已有完整稿要求审查 → ③　　收到代理师返稿 → 返稿往返</text>
+<text x="600" y="778" font-size="12" fill="#6B7685" text-anchor="middle">单对话环境按同样顺序分阶段并如实注明　·　生成技术终稿不等于递交主管机关，递交须另行授权</text>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTphZTI1MTA5ZS0wMmE0LTQwN2ItOThjYi0yZTdjY2FjZDhmZjEAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaH9sbeCU+y4vgEjT3DBSQLMAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDowZjAxNmUwNy1mMWVlLTQyZjItODAxNC03OWRjNzBiMGJmNDZscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoM3XGQXMFpBYbbr4WO6kZWAAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggfktpMt2MuQr7lR3e70DcQZHg+7a79LeldGwluU6NYrikZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaFWQe9FkSWhemp1OnLP9t+AAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIGzmZSUj5qpBn0xk3jsPw8cvHMV8dP9yIsSgqnZY/614ZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GS/eZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOmFlMjUxMDllLTAyYTQtNDA3Yi05OGNiLTJlN2NjYWNkOGZmMS9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOmFmZjdjNDEzLTkzYzItNGQyMC04M2JhLTY1YTgwNGVmZmE5OXJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCB+S2ky3Yy5CvuVHd7vQNxBkeD7trv0t6V0bCW5To1iuKJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFgg5qjO5ybauKT3d1hYGMhdoaS80KYYad9HXSH3ORvW1byiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFgguhpqKGpdGoOCmb68VSJi2deNdXtZKY9er3yLFsw54bV0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQO5gjjhntwhaV0phUlDXptCqwSYxY8FR6pVxBPHOI+EJRs8HhSy5r28PuMrjaW+6fwKUUL3y39yigDAGtDjaekI=</c2pa:manifest></metadata></svg>

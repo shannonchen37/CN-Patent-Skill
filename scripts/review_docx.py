@@ -86,6 +86,13 @@ def inspect(path):
     for number, paragraph in enumerate(body.iter(W + "p"), 1):
         marks = []
         context = []
+        for change in paragraph.findall(f"{W}pPr/{W}rPr/*"):
+            if change.tag in (W + "ins", W + "del"):
+                mark = dict(kind="paragraphMark", revision=change.tag[len(W):])
+                for field in ("id", "author", "date"):
+                    if W + field in change.attrib:
+                        mark[field] = change.get(W + field)
+                marks.append(mark)
 
         base_run = default_run.copy()
         para_format = default_paragraph.copy()

@@ -66,3 +66,20 @@ class ReviewTest(unittest.TestCase):
             self.assertEqual(override["highlight"], "none")
             self.assertEqual(override["paragraphShading"]["fill"], "FFFF00")
             self.assertEqual(insertion["date"], "2026-01-01T00:00:00Z")
+
+    def test_paragraph_break_changes_without_text_edits(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp) / "breaks.docx"
+            with ZipFile(path, "w") as doc:
+                doc.writestr("word/document.xml", f'''<w:document xmlns:w="{W[1:-1]}"><w:body>
+                  <w:p><w:pPr><w:rPr><w:del w:id="4" w:author="甲"/></w:rPr></w:pPr>
+                  <w:r><w:t>前段</w:t></w:r></w:p>
+                  <w:p><w:pPr><w:rPr><w:ins w:id="5" w:author="乙" w:date="2026-01-02T00:00:00Z"/>
+                  </w:rPr></w:pPr></w:p><w:p><w:r><w:t>后段</w:t></w:r></w:p>
+                  </w:body></w:document>''')
+            records = inspect(path)["paragraphs"]
+            self.assertEqual([(p["number"], p["context"]) for p in records], [(1, "前段"), (2, "")])
+            deletion, insertion = [p["marks"][0] for p in records]
+            self.assertEqual(deletion, dict(kind="paragraphMark", revision="del", id="4", author="甲"))
+            self.assertEqual(insertion, dict(kind="paragraphMark", revision="ins", id="5", author="乙",
+                                             date="2026-01-02T00:00:00Z"))

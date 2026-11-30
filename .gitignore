@@ -8,3 +8,4 @@ venv/
 *.key
 credentials.json
 secrets.*
+.DS_Store

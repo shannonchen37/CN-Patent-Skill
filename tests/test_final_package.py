@@ -1,6 +1,8 @@
+import errno
 import tempfile
 import unittest
 from pathlib import Path
+from unittest.mock import patch
 from xml.etree import ElementTree as ET
 from zipfile import ZipFile
 
@@ -58,3 +60,27 @@ class FinalPackageTest(unittest.TestCase):
         with self.assertRaises(ET.ParseError):
             package(self.output, [document])
         self.assertFalse(self.output.exists())
+
+    def test_fallback_publishes_without_overwriting(self):
+        path = self.document("说明书.docx")
+        with patch("scripts.package_final.os.link", side_effect=OSError(errno.ENOTSUP, "no links")):
+            package(self.output, [path])
+            with ZipFile(self.output) as bundle:
+                self.assertEqual(bundle.read(path.name), path.read_bytes())
+            self.output.write_bytes(b"existing")
+            with self.assertRaises(FileExistsError):
+                package(self.output, [path])
+            self.assertEqual(self.output.read_bytes(), b"existing")
+
+    def test_both_metadata_identities_require_explicit_retention(self):
+        path = self.document("说明书.docx")
+        with ZipFile(path, "a") as doc:
+            doc.writestr("docProps/core.xml", '<cp:coreProperties xmlns:cp="http://schemas.openxmlformats.org/'
+                         'package/2006/metadata/core-properties" xmlns:dc="http://purl.org/dc/elements/1.1/">'
+                         '<dc:creator>甲</dc:creator><cp:lastModifiedBy>乙</cp:lastModifiedBy></cp:coreProperties>')
+        for allowed, field in [([], "creator"), (["甲"], "lastModifiedBy")]:
+            with self.assertRaisesRegex(ValueError, field):
+                package(self.output, [path], allowed_authors=allowed)
+            self.assertFalse(self.output.exists())
+        package(self.output, [path], allowed_authors=["甲", "乙"])
+        self.assertTrue(self.output.exists())
